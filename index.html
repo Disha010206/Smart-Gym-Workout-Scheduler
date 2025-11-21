@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Gym Workout Scheduler</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-color: #f3faff;
+      --text-color: #333;
+      --primary-color: #0077b6;
+      --card-bg: #fff;
+    }
+
+    [data-theme="dark"] {
+      --bg-color: #0d1b2a;
+      --text-color: #f1f1f1;
+      --primary-color: #90e0ef;
+      --card-bg: #1b263b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 20px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: var(--primary-color);
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin-top: 40px;
+    }
+
+    .theme-toggle {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 6px 12px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: none;
+      background: var(--primary-color);
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .theme-toggle:hover {
+      background: #005f87;
+    }
+
+    .scheduler {
+      background: var(--card-bg);
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 35px;
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+      transition: background 0.3s;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      margin-bottom: 25px;
+    }
+
+    .form-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-row label {
+      font-weight: 600;
+    }
+
+    .form-row input,
+    .form-row select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .form-submit {
+      display: flex;
+      justify-content: center;
+    }
+
+    button {
+      background: var(--primary-color);
+      color: #fff;
+      border: none;
+      padding: 14px 26px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background .3s;
+      font-size: 16px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    button:hover {
+      background: #005f87;
+    }
+
+    #plan {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 30px auto;
+    }
+
+    .day-card {
+      background: var(--card-bg);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+      padding: 18px;
+      transition: transform 0.4s ease, background 0.3s;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 0.5s forwards;
+    }
+
+    .day-card h3 {
+      margin-top: 0;
+      color: var(--primary-color);
+      text-align: center;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .exercise {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+      cursor: pointer;
+    }
+
+    .exercise img {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .exercise-info h4 {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .exercise-info p {
+      margin: 2px 0;
+      font-size: 14px;
+      color: var(--text-color);
+    }
+
+    .exercise:hover {
+      background-color: rgba(0, 119, 182, 0.1);
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 28px;
+      }
+
+      .scheduler {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+  <h1>Smart Gym Workout Scheduler</h1>
+  <div class="scheduler">
+    <form id="plan-form">
+      <div class="form-group">
+        <div class="form-row">
+          <label for="duration">Max Daily Duration (mins)</label>
+          <input type="number" id="duration" min="5" value="30" step="5" />
+        </div>
+        <div class="form-row">
+          <label for="muscle">Muscle Group you want to start with</label>
+          <select id="muscle">
+            <option>Chest</option>
+            <option>Back</option>
+            <option>Shoulders</option>
+            <option>Biceps</option>
+            <option>Triceps</option>
+            <option>Legs</option>
+            <option>Core</option>
+            <option>Full Body</option>
+          </select>
+        </div>
+        <div class="form-submit">
+          <button type="submit">Generate 7‑Day Plan</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <h2>Your 7‑Day Plan</h2>
+  <div id="plan"></div>
+
+  <script>
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    if (prefersDark) document.documentElement.setAttribute('data-theme', 'dark');
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme');
+      document.documentElement.setAttribute('data-theme', current === 'dark' ? 'light' : 'dark');
+    }
+
+    document.getElementById('plan-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const max_duration = Number(document.getElementById('duration').value);
+      const muscle_group = document.getElementById('muscle').value;
+
+      const res = await fetch('http://127.0.0.1:5000/generate-plan', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ muscle_group, max_duration })
+      });
+
+      const plan = await res.json();
+      renderPlan(plan);
+    });
+
+    function renderPlan(plan) {
+      const planEl = document.getElementById('plan');
+      planEl.innerHTML = '';
+
+      plan.forEach((day, idx) => {
+        const card = document.createElement('div');
+        card.className = 'day-card';
+        card.style.animationDelay = `${idx * 0.1}s`;
+        card.innerHTML = `<h3>Day ${idx + 1} – ${day.muscle_group}</h3>`;
+
+        if (!day.exercises.length) {
+          const noData = document.createElement('p');
+          noData.textContent = 'No exercises available.';
+          card.appendChild(noData);
+        }
+
+        day.exercises.forEach(ex => {
+          const item = document.createElement('div');
+          item.className = 'exercise';
+
+          const img = document.createElement('img');
+          img.src = ex.image || 'https://via.placeholder.com/60';
+          img.alt = ex.name || 'Exercise';
+
+          const info = document.createElement('div');
+          info.className = 'exercise-info';
+          info.innerHTML = `
+            <h4>${ex.name}</h4>
+            <p>${ex.duration} mins · ${ex.muscle_group}</p>
+            <p style="font-size:13px">${ex.description || 'No description available.'}</p>
+          `;
+
+          item.addEventListener('click', () => {
+            if (ex.video_link) {
+              window.open(ex.video_link, '_blank');
+            }
+          });
+
+          item.appendChild(img);
+          item.appendChild(info);
+          card.appendChild(item);
+        });
+
+        planEl.appendChild(card);
+      });
+    }
+  </script>
+</body>
+</html>

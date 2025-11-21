@@ -1,0 +1,514 @@
+[
+    {
+      "name": "Push-ups",
+      "duration": 5,
+      "muscle_group": "Chest",
+      "description": "Bodyweight exercise targeting chest and triceps.",
+      "image": "https://media.istockphoto.com/id/498315681/photo/feeling-good-looking-great-from-working-out-regularly.jpg?s=612x612&w=0&k=20&c=duQJAouxh66t4bmpiEWuYuQFyWRnHi53G1EusiZzYd0=",
+      "video_link": "https://www.youtube.com/watch?v=_l3ySVKYVJ8"
+    },
+    {
+      "name": "Bench Press",
+      "duration": 8,
+      "muscle_group": "Chest",
+      "description": "Compound lift using barbell to target chest.",
+      "image": "https://media.istockphoto.com/id/1028273740/photo/man-during-bench-press-exercise.jpg?s=612x612&w=0&k=20&c=pTNDqP6UbgTm39u9GHFqDiH13o1cm1l4xYHBdoiSdkg=",
+      "video_link": "https://www.youtube.com/watch?v=gRVjAtPip0Y"
+    },
+    {
+      "name": "Incline Dumbbell Press",
+      "duration": 7,
+      "muscle_group": "Chest",
+      "description": "Targets upper chest using dumbbells.",
+      "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAoVNhy23884zVSls3qWJ2OU5kkPOmw2uX-Q&s",
+      "video_link": "https://www.youtube.com/watch?v=8iPEnn-ltC8"
+    },
+    {
+      "name": "Chest Fly",
+      "duration": 6,
+      "muscle_group": "Chest",
+      "description": "Isolation move with dumbbells or cables.",
+      "image":"https://www.puregym.com/media/xiihwupr/dumbbell-floor-fly.jpg?quality=80",
+      "video_link": "https://www.youtube.com/watch?v=eozdVDA78K0"
+    },
+    {
+      "name": "Cable Crossover",
+      "duration": 7,
+      "muscle_group": "Chest",
+      "description": "Cable machine exercise for chest.",
+      "image":"https://media.istockphoto.com/id/477135488/photo/cable-crossover-girl.jpg?s=612x612&w=0&k=20&c=9WNnwiJb6nyVhiCpJkY-E9EJz_CrWdDF2fn83H6dhR4=",
+      "video_link": "https://www.youtube.com/watch?v=taI4XduLpTk"
+    },
+    {
+      "name": "Dips (Chest)",
+      "duration": 6,
+      "muscle_group": "Chest",
+      "description": "Bodyweight exercise targeting lower chest.",
+      "image":"https://cdn.shopify.com/s/files/1/0542/7488/3781/files/10.12.24_Dips_Ubungen_3.jpg?v=1732793975",
+      "video_link": "https://www.youtube.com/watch?v=2z8JmcrW-As"
+    },
+    {
+      "name": "Pec Deck Machine",
+      "duration": 5,
+      "muscle_group": "Chest",
+      "description": "Machine-based chest isolation.",
+      "image":"https://5.imimg.com/data5/SELLER/Default/2022/9/JV/XA/TO/97807337/pec-deck-machine-500x500.jpeg",
+      "video_link": "https://www.youtube.com/watch?v=sAeDw6xhFFw"
+    },
+    {
+      "name": "Push-Up with Clap",
+      "duration": 5,
+      "muscle_group": "Chest",
+      "description": "Explosive push-up variation.",
+      "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSeVUrQ6at8JDv_6iNDjGjrbWfFMjI1Bq2g&s",
+      "video_link": "https://www.youtube.com/watch?v=s9PXwtakLA4"
+    },
+    {
+      "name": "Pull-ups",
+      "duration": 6,
+      "muscle_group": "Back",
+      "description": "Bodyweight pull for lats and upper back.",
+      "image":"https://i0.wp.com/post.healthline.com/wp-content/uploads/2019/12/pull-up-pullup-gym-1296x728-header-1296x728.jpg?w=1155&h=1528",
+      "video_link": "https://www.youtube.com/watch?v=eGo4IYlbE5g"
+    },
+    {
+      "name": "Lat Pulldown",
+      "duration": 7,
+      "muscle_group": "Back",
+      "description": "Machine-based lat exercise.",
+      "image":"https://admin.wellandgood.com/wp-content/uploads/sites/3/2024/05/lat-pulldown.jpg",
+      "video_link": "https://www.youtube.com/watch?v=CAwf7n6Luuc"
+    },
+    {
+      "name": "Deadlifts",
+      "duration": 9,
+      "muscle_group": "Back",
+      "description": "Full-body movement heavily targeting back.",
+      "image":"https://images.ctfassets.net/8urtyqugdt2l/7BbRGqwGuCSrkkVXbSELg5/e74283e5d48437abbbcc5bf6a1f010a7/desktop-romanian-deadlift.jpg",
+      "video_link": "https://www.youtube.com/watch?v=op9kVnSso6Q"
+    },
+    {
+      "name": "Bent-over Rows",
+      "duration": 7,
+      "muscle_group": "Back",
+      "description": "Barbell row for middle back.",
+      "image":"https://julielohre.com/wp-content/uploads/2022/01/Dumbbell-Row.jpg",
+      "video_link": "https://www.youtube.com/watch?v=vT2GjY_Umpw"
+    },
+    {
+      "name": "Seated Cable Row",
+      "duration": 6,
+      "muscle_group": "Back",
+      "description": "Targets mid-back and traps.",
+      "image":"https://www.dmoose.com/cdn/shop/articles/1_45c5f6c0-9516-4a53-ab23-0dbed0d5af52.png?v=1646660212",
+      "video_link": "https://www.youtube.com/watch?v=sP_4vybjVJs"
+    },
+    {
+      "name": "T-Bar Row",
+      "duration": 6,
+      "muscle_group": "Back",
+      "description": "Row variation using landmine setup.",
+      "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlzFl6YBmRIBoUSGTqESF_PoibzJURpdfaa5u2GdcV6hCe739kcR1mV7bRW1Mlg_2oHzA&usqp=CAU",
+      "video_link": "https://www.youtube.com/watch?v=BVSTYt02SuY"
+    },
+    {
+      "name": "Inverted Row",
+      "duration": 5,
+      "muscle_group": "Back",
+      "description": "Bodyweight pulling exercise.",
+      "image":"https://s3assets.skimble.com/assets/1207727/image_iphone.jpg",
+      "video_link": "https://www.youtube.com/watch?v=9fItzuh9Iok"
+    },
+    {
+      "name": "Single Arm Dumbbell Row",
+      "duration": 6,
+      "muscle_group": "Back",
+      "description": "Unilateral row for lats.",
+      "image":"https://www.puregym.com/media/htyfe25b/single-arm-dumbbell-row.jpg?quality=80",
+      "video_link": "https://www.youtube.com/watch?v=pYcpY20QaE8"
+    },
+    {
+      "name": "Overhead Press",
+      "duration": 7,
+      "muscle_group": "Shoulders",
+      "description": "Barbell press for delts.",
+      "image":"https://www.verywellfit.com/thmb/DXsw3JTOJyiY5oNDsCET0F6kx9g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/About-A52-CleanAndPress-703copy-570574d75f9b581408c96262.jpg",
+      "video_link": "https://www.youtube.com/watch?v=qEwKCR5JCog"
+    },
+    {
+      "name": "Lateral Raises",
+      "duration": 5,
+      "muscle_group": "Shoulders",
+      "description": "Isolation exercise for side delts.",
+      "image":"https://images.ctfassets.net/8urtyqugdt2l/4yx2hx2bseOyDZmqFk32za/b177c068d64a4df9f9c305cddcfd9c41/desktop-lateral-raises.jpg",
+      "video_link": "https://www.youtube.com/watch?v=3VcKaXpzqRo"
+    },
+    {
+      "name": "Front Raises",
+      "duration": 5,
+      "muscle_group": "Shoulders",
+      "description": "Targets front delts.",
+      "image":"https://www.dmoose.com/cdn/shop/articles/1_4cd4953d-bb36-43b2-b137-0003b8e77955.jpg?v=1653303297",
+      "video_link": "https://www.youtube.com/watch?v=-t7fuZ0KhDA"
+    },
+    {
+      "name": "Arnold Press",
+      "duration": 6,
+      "muscle_group": "Shoulders",
+      "description": "Rotating dumbbell shoulder press.",
+      "image":"https://steelsupplements.com/cdn/shop/articles/shutterstock_1924434608_1000x.jpg?v=1632227293",
+      "video_link": "https://www.youtube.com/watch?v=vj2w851ZHRM"
+    },
+    {
+      "name": "Face Pulls",
+      "duration": 5,
+      "muscle_group": "Shoulders",
+      "description": "Targets rear delts and traps.",
+      "image":"https://www.mensjournal.com/.image/ar_4:3%2Cc_fill%2Ccs_srgb%2Cfl_progressive%2Cg_xy_center%2Cq_auto:good%2Cw_1200%2Cx_1314%2Cy_399/MTk3MTgxODA2Mjg4NTc3ODU1/facepullpromo.jpg",
+      "video_link": "https://www.youtube.com/watch?v=rep-qVOkqgk"
+    },
+    {
+      "name": "Reverse Pec Deck",
+      "duration": 6,
+      "muscle_group": "Shoulders",
+      "description": "Machine for rear delts.",
+      "image":"https://s3assets.skimble.com/assets/1524491/image_iphone.jpg",
+      "video_link": "https://www.youtube.com/watch?v=pDTHS9wAG3E"
+    },
+    {
+      "name": "Cable Lateral Raises",
+      "duration": 5,
+      "muscle_group": "Shoulders",
+      "description": "Cable version for constant tension.",
+      "image":"https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2018/01/1109-cable-lateral-raise1.jpg?quality=86&strip=all",
+      "video_link": "https://www.youtube.com/watch?v=Z5FA9aq3L6A"
+    },
+    {
+      "name": "Push Press",
+      "duration": 6,
+      "muscle_group": "Shoulders",
+      "description": "Explosive shoulder press.",
+      "image":"https://connectpt.ca/wp-content/uploads/2023/09/strength-training-edmonton-scaled.webp",
+      "video_link": "https://www.youtube.com/watch?v=iaBVSJm78ko"
+    },
+    {
+      "name": "Barbell Curls",
+      "duration": 6,
+      "muscle_group": "Biceps",
+      "description": "Mass-building bicep curl.",
+      "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW7YDZxFcECFfxscSnJW5fQh9W9jt9_inI3g&s",
+      "video_link": "https://www.youtube.com/watch?v=kwG2ipFRgfo"
+    },
+    {
+      "name": "Dumbbell Curls",
+      "duration": 5,
+      "muscle_group": "Biceps",
+      "description": "Alternating curls for biceps.",
+      "image":"https://www.shutterstock.com/image-photo/blonde-girl-doing-biceps-curls-600nw-2172095867.jpg",
+      "video_link": "https://www.youtube.com/watch?v=ykJmrZ5v0Oo"
+    },
+    {
+      "name": "Hammer Curls",
+      "duration": 5,
+      "muscle_group": "Biceps",
+      "description": "Targets brachialis and biceps.",
+      "image":"https://t3.ftcdn.net/jpg/04/36/22/60/360_F_436226083_jIN8nnBEuLIZRHyQ3CBkFGxmqrE1Ttu3.jpg",
+      "video_link": "https://www.youtube.com/watch?v=zC3nLlEvin4"
+    },
+    {
+      "name": "Preacher Curls",
+      "duration": 6,
+      "muscle_group": "Biceps",
+      "description": "Isolation curl for peak contraction.",
+      "image":"https://t3.ftcdn.net/jpg/07/62/16/18/360_F_762161810_n3BPxRTXxHfJXeKDqAlTom8ZU0UrCmxe.jpg",
+      "video_link": "https://www.youtube.com/watch?v=MYqZf8LiWm8"
+    },
+    {
+      "name": "Concentration Curls",
+      "duration": 5,
+      "muscle_group": "Biceps",
+      "description": "Unilateral focus on bicep peak.",
+      "image":"https://au.myprotein.com/images?url=https://blogscdn.thehut.net/app/uploads/sites/478/2016/07/shutterstock_590448686-1-min_1628667408.jpg&format=webp&auto=avif&width=700&height=385&fit=crop",
+      "video_link": "https://www.youtube.com/watch?v=VMbDQ8PZazY"
+    },
+    {
+      "name": "Cable Curls",
+      "duration": 5,
+      "muscle_group": "Biceps",
+      "description": "Constant tension using cables.",
+      "image":"https://barbend.com/wp-content/uploads/2023/04/Barbend.com-Featured-Image-cable-biceps-curl.jpg",
+      "video_link": "https://www.youtube.com/watch?v=GNlopToAZyg"
+    },
+    {
+      "name": "Incline Dumbbell Curl",
+      "duration": 6,
+      "muscle_group": "Biceps",
+      "description": "Stretch curl variation.",
+      "image":"https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2018/01/800-exercise-incline-dumbbell-curl.jpg?quality=86&strip=all",
+      "video_link": "https://www.youtube.com/watch?v=soxrZlIl35U"
+    },
+    {
+      "name": "Zottman Curl",
+      "duration": 6,
+      "muscle_group": "Biceps",
+      "description": "Curl plus rotation for forearms.",
+      "image":"https://swolverine.com/cdn/shop/articles/Zottman_Curl_-_Swolverine_600x600_crop_center.jpg?v=1653327566",
+      "video_link": "https://www.youtube.com/watch?v=kt4qGX-ZcLQ"
+    },
+    {
+        "name": "Triceps Dips",
+        "duration": 10,
+        "muscle_group": "Triceps",
+        "description": "Bodyweight dip to target triceps",
+        "image": "https://media.istockphoto.com/id/1224332329/photo/tricep-dips-home-workout.jpg?s=612x612&w=0&k=20&c=2DW5f_BfHqF5dE3c00lL7Rk2KNrw3g1Rykh0ay2qKyw=",
+        "video_link": "https://youtu.be/0326dy_-CzM"
+      },
+      {
+        "name": "Triceps Pushdown",
+        "duration": 8,
+        "muscle_group": "Triceps",
+        "description": "Cable pushdown using rope or bar",
+        "image": "https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2019/08/V-Pushdown-Tricep-Workout.jpg?quality=86&strip=all",
+        "video_link": "https://youtu.be/2-LAMcpzODU"
+      },
+      {
+        "name": "Overhead Triceps Extension",
+        "duration": 10,
+        "muscle_group": "Triceps",
+        "description": "Dumbbell extension overhead",
+        "image": "https://media.post.rvohealth.io/wp-content/uploads/2021/10/overhead-tricep-extension-dumbbell-732x549-thumbnail.jpg",
+        "video_link": "https://youtu.be/YbX7Wd8jQ-Q"
+      },
+      {
+        "name": "Close Grip Bench Press",
+        "duration": 12,
+        "muscle_group": "Triceps",
+        "description": "Bench press with narrow grip",
+        "image": "https://www.dmoose.com/cdn/shop/articles/1_155d781f-a698-40e7-bdb6-f0de019f9b89.jpg?v=1648738774",
+        "video_link": "https://youtu.be/1Z2D-1vFbXg"
+      },
+      {
+        "name": "Kickbacks",
+        "duration": 8,
+        "muscle_group": "Triceps",
+        "description": "Dumbbell triceps extension behind",
+        "image": "https://www.dmoose.com/cdn/shop/articles/1_145ed2c9-62a8-4889-a706-d139a30a5c2f.png?v=1646658594",
+        "video_link": "https://www.youtube.com/watch?v=SqO-VUEak2M"
+      },
+      {
+        "name": "Diamond Pushups",
+        "duration": 6,
+        "muscle_group": "Triceps",
+        "description": "Pushup with diamond hand position",
+        "image": "https://res.cloudinary.com/peloton-cycle/image/fetch/f_auto,c_limit,w_3840,q_90/https://images.ctfassets.net/6ilvqec50fal/JdeBsAsNI2XepyM4IDL1U/ef2c96e26f7c3af5bce6db428cd1237f/Screenshot_2024-03-21_at_12.36.05_PM.png",
+       "video_link": "https://youtu.be/J0DnG1_S92I"
+      },
+      {
+        "name": "Skull Crushers",
+        "duration": 10,
+        "muscle_group": "Triceps",
+        "description": "Lying triceps extensions",
+        "image": "https://res.cloudinary.com/peloton-cycle/image/fetch/c_fill,dpr_1.0,w_1024,h_768,x_415,y_433/f_auto/q_auto/https://images.ctfassets.net/6ilvqec50fal/1EVqRiVWSmXOCcdLZr8C9f/31cee9c921f32aa06278db6249143aac/Screenshot_2024-04-30_at_5.30.09_PM.png",
+        "video_link": "https://youtu.be/d_KZxkY_0cM"
+      },
+      {
+        "name": "Bench Dips",
+        "duration": 9,
+        "muscle_group": "Triceps",
+        "description": "Triceps dips using bench",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/img-2220-jpg-1571859261.jpg",
+        "video_link": "https://youtu.be/6kALZikXxLc"
+      },
+      {
+        "name": "Squats",
+        "duration": 12,
+        "muscle_group": "Legs",
+        "description": "Compound movement for quads and glutes",
+        "image": "https://assets.vogue.in/photos/5f645595705e820dfee8dfd2/2:3/w_2560%2Cc_limit/squat%2520fitness%2520exercise.jpg",
+        "video_link": "https://youtu.be/aclHkVaku9U"
+      },
+      {
+        "name": "Lunges",
+        "duration": 10,
+        "muscle_group": "Legs",
+        "description": "Forward or walking lunges",
+        "image": "https://evofitness.at/wp-content/uploads/2025/05/evo-2020-pp-march-banner_23.jpg",
+        "video_link": "https://youtu.be/QOVaHwm-Q6U"
+      },
+      {
+        "name": "Leg Press",
+        "duration": 8,
+        "muscle_group": "Legs",
+        "description": "Machine-based leg push",
+        "image": "https://www.dmoose.com/cdn/shop/articles/1_511672c1-0ca0-4b6e-be72-fe90718e9ab1.jpg?v=1648897916",
+        "video_link": "https://youtu.be/IZxyjW7MPJQ"
+      },
+      {
+        "name": "Hamstring Curls",
+        "duration": 7,
+        "muscle_group": "Legs",
+        "description": "Isolate hamstring muscle",
+        "image": "https://cdn.mos.cms.futurecdn.net/ms8egWpjz9yjHM9ehnxYQk-1200-80.jpg",
+        "video_link": "https://www.youtube.com/watch?v=SiwJ_T62l9c"
+      },
+      {
+        "name": "Leg Extensions",
+        "duration": 6,
+        "muscle_group": "Legs",
+        "description": "Isolate quads",
+        "image": "https://watsongym.co.uk/wp-content/uploads/2023/03/Leg-Extension-Leg-Curl-1.jpg",
+        "video_link": "https://youtu.be/YyvSfVjQeL0"
+      },
+      {
+        "name": "Calf Raises",
+        "duration": 5,
+        "muscle_group": "Legs",
+        "description": "Standing or seated calf raises",
+        "image": "https://media.hearstapps.com/loop/calf-raise-double-with-dumbbells-1636114157-666860f162f39.mp4/poster.jpg",
+        "video_link": "https://youtu.be/-M4-G8p8fmc"
+      },
+      {
+        "name": "Step Ups",
+        "duration": 10,
+        "muscle_group": "Legs",
+        "description": "Step onto elevated surface",
+        "image": "https://s3assets.skimble.com/assets/1785461/skimble-workout-trainer-exercise-dumbbell-step-ups-4_iphone.jpg",
+        "video_link": "https://youtu.be/GywVjOeFJmY"
+      },
+      {
+        "name": "Bulgarian Split Squats",
+        "duration": 10,
+        "muscle_group": "Legs",
+        "description": "Legs on bench, squat down",
+        "image": "https://www.dmoose.com/cdn/shop/articles/1_d9d98beb-e398-4f2c-a016-307d4793670f.jpg?v=1657279359",
+        "video_link": "https://youtu.be/2C-uNgKwPLE"
+      },
+      {
+        "name": "Plank",
+        "duration": 5,
+        "muscle_group": "Core",
+        "description": "Isometric core hold",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/hdm119918mh15842-1545237096.png?crop=0.668xw:1.00xh;0.117xw,0&resize=1200:*",
+        "video_link": "https://youtu.be/pSHjTRCQxIw"
+      },
+      {
+        "name": "Crunches",
+        "duration": 5,
+        "muscle_group": "Core",
+        "description": "Abdominal contraction",
+        "image": "https://t4.ftcdn.net/jpg/04/45/89/03/360_F_445890308_bpdhlNEmzB6YObZmawSU3VhEofHmQ4OA.jpg",
+        "video_link": "https://youtu.be/Xyd_fa5zoEU"
+      },
+      {
+        "name": "Leg Raises",
+        "duration": 6,
+        "muscle_group": "Core",
+        "description": "Raise legs vertically",
+        "image": "https://img.livestrong.com/-/clsd/getty/dc13dfd7d7f8434490bd97cee3222aa2.jpg",
+        "video_link": "https://youtu.be/JB2oyawG9KI"
+      },
+      {
+        "name": "Bicycle Crunches",
+        "duration": 6,
+        "muscle_group": "Core",
+        "description": "Elbow to opposite knee crunch",
+        "image": "https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2020/04/Man-Doing-Crunches-At-Home.jpg?quality=86&strip=all",
+        "video_link": "https://youtu.be/Iwyvozckjak"
+      },
+      {
+        "name": "Russian Twists",
+        "duration": 5,
+        "muscle_group": "Core",
+        "description": "Twist torso side to side",
+        "image": "https://img.livestrong.com/640/cme-data/getty%2F51780883272c474c9265289477e58ef3.jpg",
+        "video_link": "https://youtu.be/wkD8rjkodUI"
+      },
+      {
+        "name": "Mountain Climbers",
+        "duration": 4,
+        "muscle_group": "Core",
+        "description": "Cardio + core workout",
+        "image": "https://www.endomondo.com/wp-content/uploads/2024/08/feature-2024-08-08-1.jpg",
+        "video_link": "https://youtu.be/nmwgirgXLYM"
+      },
+      {
+        "name": "Hanging Leg Raises",
+        "duration": 6,
+        "muscle_group": "Core",
+        "description": "Leg raises from pull-up bar",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/woman-hanging-on-wall-bars-performing-legs-raises-royalty-free-image-1668702652.jpg?crop=0.668xw:1.00xh;0.296xw,0&resize=980:*",
+        "video_link": "https://youtu.be/PQ6EXkvWgf8"
+      },
+      {
+        "name": "V-Ups",
+        "duration": 5,
+        "muscle_group": "Core",
+        "description": "Simultaneous arm-leg raise",
+        "image": "https://bod-blog-assets.prod.cd.beachbodyondemand.com/bod-blog/wp-content/uploads/2022/09/08142536/v-sit-up-960.png",
+        "video_link": "https://www.youtube.com/watch?v=7UVgs18Y1P4"
+      },
+      {
+        "name": "Burpees",
+        "duration": 6,
+        "muscle_group": "Full Body",
+        "description": "Explosive cardio + full body",
+        "image": "https://media.post.rvohealth.io/wp-content/uploads/2019/09/Athletes-doing-burpee-exercise-in-crossfit-gym-732x549-thumbnail.jpg",
+        "video_link": "https://youtu.be/dZgVxmf6jkA"
+      },
+      {
+        "name": "Kettlebell Swings",
+        "duration": 6,
+        "muscle_group": "Full Body",
+        "description": "Swing motion with kettlebell",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/kettlebell-swings-67bdee4e2d672.jpg?crop=0.668xw:1.00xh;0.215xw,0&resize=1200:*",
+        "video_link": "https://youtu.be/YSxkJPNKeS8"
+      },
+      {
+        "name": "Snatch",
+        "duration": 10,
+        "muscle_group": "Full Body",
+        "description": "Olympic full body lift",
+        "image": "https://swolverine.com/cdn/shop/articles/Power_Snatch_Benefits_600x.jpg?v=1640909392",
+        "video_link": "https://youtu.be/hVT5xehTTX8"
+     },
+      {
+        "name": "Clean and Jerk",
+        "duration": 10,
+        "muscle_group": "Full Body",
+        "description": "Olympic lift combo",
+        "image": "https://media.istockphoto.com/id/546202054/photo/fit-young-woman-working-out-with-a-barbell.jpg?s=612x612&w=0&k=20&c=TygtNIMVHpYymiAv6bacJwg_oQs3dxE2BMCb1085OVE=",
+        "video_link": "https://youtu.be/HxLaT2x92U8"
+      },
+      {
+        "name": "Thrusters",
+        "duration": 9,
+        "muscle_group": "Full Body",
+        "description": "Squat to press movement",
+        "image": "https://img.freepik.com/free-photo/young-beautiful-sportive-girl-smiling-training-dark-background_176420-55059.jpg",
+        "video_link": "https://youtu.be/z0rxydSolwU"
+      },
+      {
+        "name": "Bear Crawls",
+        "duration": 5,
+        "muscle_group": "Full Body",
+        "description": "Crawling on all fours",
+        "image": "https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2018/01/1109-sled-drag.jpg?quality=86&strip=all",
+        "video_link": "https://youtu.be/UExSdGFbN3k"
+      },
+      {
+        "name": "Wall Balls",
+        "duration": 6,
+        "muscle_group": "Full Body",
+        "description": "Medicine ball throw",
+        "image": "https://wolverson-fitness.co.uk/cdn/shop/files/CENTR-x-HYROX-Competition-Wall-Ball-0.jpg?v=1718790095&width=1600",
+        "video_link": "https://youtu.be/3ZJdCz6DqXY"
+      },
+      {
+        "name": "Battle Ropes",
+        "duration": 5,
+        "muscle_group": "Full Body",
+        "description": "Heavy rope waves",
+        "image": "https://i.pinimg.com/736x/43/e0/c7/43e0c7c08a9dfb0c52b158f0f8560e6c.jpg",
+        "video_link": "https://youtu.be/_pGzJAQGClc"
+      }
+  ]
